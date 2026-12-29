@@ -1,5 +1,5 @@
-const release="0.4.5-dev.4-compat.1-cae696fb4f3784d2";
-const shell=["index.html","app.webmanifest","icon-192.png","icon-512.png","assets/index-GprQnXmU.js","assets/index-NyFzDgTW.css","assets/pdf-EVA8niTw.js","assets/pdf-unused-Bqb0WDQl.js","assets/react-DazSBHO2.js","assets/supabase-gggzLGR4.js","assets/typefaces-BZgj9ptd.js"];
+const release="0.4.5-dev.4-compat.2-4569167cfdc15774";
+const shell=["index.html","app.webmanifest","icon-192.png","icon-512.png","assets/index-BwuJZoc1.css","assets/index-K_07mh3Z.js","assets/pdf-D_liaiYd.js","assets/pdf-unused-Bqb0WDQl.js","assets/react-DazSBHO2.js","assets/supabase-gggzLGR4.js","assets/typefaces-BZgj9ptd.js"];
 // Only prebuilt files on the private static origin. No runtime cache writes.
 const scope=self.registration.scope
 const prefix='orcaponto-shell:'+scope+':'
